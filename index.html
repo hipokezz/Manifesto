@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ====== SEO: ALAN ADINI ALINCA "manifestoesports.com" YERİNE KENDİ ADRESİNİ YAZ ====== -->
+<title>Manifesto Esports (MFSTO) | Valorant Premier Takımı</title>
+<meta name="description" content="Manifesto Esports (MFSTO) resmi sitesi. Valorant Premier ligindeki takımımız, kadro, maç sonuçları, fikstür ve duyurular.">
+<meta name="keywords" content="Manifesto Esports, MFSTO, Manifesto Valorant, Valorant Premier, Valorant takımı, Türkiye Valorant">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="canonical" href="https://manifestoesports.com/">
+<link rel="icon" href="logo.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Manifesto Esports">
+<meta property="og:title" content="Manifesto Esports (MFSTO) | Valorant Premier">
+<meta property="og:description" content="Valorant Premier takımımız Manifesto Esports. Kadro, maçlar ve duyurular.">
+<meta property="og:url" content="https://manifestoesports.com/">
+<meta property="og:image" content="https://manifestoesports.com/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsTeam",
+  "name": "Manifesto Esports",
+  "alternateName": ["MFSTO", "Manifesto"],
+  "sport": "Valorant",
+  "url": "https://manifestoesports.com/",
+  "logo": "https://manifestoesports.com/logo.png",
+  "description": "Valorant Premier takımı Manifesto Esports."
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0b0d; --panel:#141417; --panel2:#1b1b20; --line:#2a2a31;
+  --red:#e10b1f; --red2:#ff2e42; --text:#f2f2f4; --mute:#9a9aa6;
+  --win:#27c46a; --loss:#e10b1f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Rajdhani',system-ui,sans-serif;font-size:18px;line-height:1.5;
+  background-image:radial-gradient(900px 500px at 50% -10%,rgba(225,11,31,.18),transparent 70%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Oxanium',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,11,13,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Oxanium';font-weight:800;letter-spacing:.08em}
+.brand img{height:38px;width:auto;background:#fff;border-radius:6px;padding:2px}
+nav ul{display:flex;gap:22px;list-style:none;font-weight:600;text-transform:uppercase;font-size:15px;letter-spacing:.08em}
+nav ul a{color:var(--mute);transition:.2s}
+nav ul a:hover{color:var(--red2)}
+
+/* hero */
+.hero{text-align:center;padding:70px 0 60px}
+.logo-box{width:min(320px,70vw);margin:0 auto 18px;background:#fff;border-radius:18px;padding:6px;box-shadow:0 0 60px rgba(225,11,31,.35)}
+.logo-box img{border-radius:14px}
+.logo-box img{width:100%;height:auto;display:block}
+.logo-fallback{display:none;font-family:'Oxanium';font-weight:800;font-size:96px;color:var(--red);line-height:1}
+.hero h1{font-size:clamp(34px,7vw,64px);font-weight:800;line-height:1.05}
+.hero h1 span{color:var(--red)}
+.tagline{color:var(--mute);margin-top:10px;font-size:20px;letter-spacing:.2em;text-transform:uppercase}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0}
+.badge{border:1px solid var(--line);background:var(--panel);padding:6px 14px;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em;
+  clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.badge b{color:var(--red2)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;font-family:'Oxanium';font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:15px;
+  clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:.2s}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red2)}
+.btn.dark{background:var(--panel2);color:var(--text);border:0}.btn.dark:hover{background:#26262d}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
+.stat{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);padding:18px}
+.stat .n{font-family:'Oxanium';font-size:34px;font-weight:800}
+.stat .l{color:var(--mute);text-transform:uppercase;font-size:14px;letter-spacing:.12em}
+
+section{padding:46px 0}
+.sec-title{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.sec-title h2{font-size:28px}
+.sec-title::before{content:"";width:10px;height:28px;background:var(--red);transform:skewX(-18deg)}
+.sec-title::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* roster */
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.player{background:var(--panel);border:1px solid var(--line);padding:22px 18px;position:relative;overflow:hidden;transition:.25s}
+.player:hover{transform:translateY(-4px);border-color:var(--red)}
+.player::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;background:var(--red);opacity:.12;transform:rotate(45deg)}
+.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--red),#5a0510);display:grid;place-items:center;
+  font-family:'Oxanium';font-weight:800;font-size:26px;margin-bottom:12px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.player h3{font-size:22px}
+.role{color:var(--red2);font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.1em}
+.meta{color:var(--mute);font-size:15px;margin-top:6px}
+.player a.tr{display:inline-block;margin-top:10px;font-size:14px;color:var(--mute);border-bottom:1px solid var(--line)}
+.player a.tr:hover{color:var(--text)}
+.captain{position:absolute;top:10px;right:12px;font-size:12px;background:var(--red);padding:1px 8px;font-weight:700;letter-spacing:.1em}
+
+/* matches */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sub{font-family:'Oxanium';text-transform:uppercase;color:var(--mute);font-size:15px;letter-spacing:.14em;margin-bottom:10px}
+.match{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:14px 16px;margin-bottom:10px}
+.match .d{color:var(--mute);font-size:14px;text-align:center;min-width:64px;line-height:1.2}
+.match .vs{font-weight:700;font-size:20px}
+.match .vs small{display:block;color:var(--mute);font-size:14px;font-weight:500}
+.res{font-family:'Oxanium';font-weight:800;padding:4px 12px;min-width:64px;text-align:center}
+.res.W{background:rgba(39,196,106,.15);color:var(--win)}
+.res.L{background:rgba(225,11,31,.15);color:var(--loss)}
+.res.U{background:var(--panel2);color:var(--mute);font-size:13px}
+.empty{color:var(--mute);padding:14px;border:1px dashed var(--line)}
+
+/* news */
+.news{display:grid;gap:12px}
+.post{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);padding:16px 18px}
+.post time{color:var(--red2);font-weight:700;font-size:14px;letter-spacing:.1em}
+.post h3{font-size:20px;margin:2px 0 4px}
+.post p{color:var(--mute)}
+
+/* social */
+.socials{display:flex;gap:12px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);text-align:center;font-size:15px}
+
+@media(max-width:800px){
+  .stats{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}
+  nav ul{gap:14px;font-size:13px}.brand span{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="logo.png" alt="Manifesto Esports logosu" onerror="this.style.display='none'"><span>MANIFESTO</span></a>
+    <ul>
+      <li><a href="#kadro">Kadro</a></li>
+      <li><a href="#maclar">Maçlar</a></li>
+      <li><a href="#duyurular">Duyurular</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="logo-box">
+      <img src="logo.png" alt="Manifesto Esports logosu" onerror="this.style.display='none';document.getElementById('lf').style.display='block'">
+      <div id="lf" class="logo-fallback">M</div>
+    </div>
+    <h1>Manifesto <span>Esports</span></h1>
+    <p class="tagline">MFSTO · Valorant Premier</p>
+    <div class="badges">
+      <span class="badge">Oyun: <b>Valorant</b></span>
+      <span class="badge">Lig: <b id="b-league"></b></span>
+      <span class="badge">Bölge: <b id="b-region"></b></span>
+    </div>
+    <div class="btns">
+      <a class="btn red" href="#maclar">Maçlar</a>
+      <a class="btn dark" href="#kadro">Kadroyu Gör</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="stats" id="stats"></div>
+
+  <section id="kadro">
+    <div class="sec-title"><h2>Kadro</h2></div>
+    <div class="roster" id="roster"></div>
+  </section>
+
+  <section id="maclar">
+    <div class="sec-title"><h2>Maçlar</h2></div>
+    <div class="cols">
+      <div><div class="sub">Yaklaşan</div><div id="upcoming"></div></div>
+      <div><div class="sub">Son Sonuçlar</div><div id="results"></div></div>
+    </div>
+  </section>
+
+  <section id="duyurular">
+    <div class="sec-title"><h2>Duyurular</h2></div>
+    <div class="news" id="news"></div>
+  </section>
+
+  <section id="iletisim">
+    <div class="sec-title"><h2>Bizi Takip Et</h2></div>
+    <div class="socials" id="socials"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> Manifesto Esports · Valorant Premier · Bu site resmi olmayan bir takım sayfasıdır; Riot Games ile bağlantılı değildir.</div>
+</footer>
+
+<script>
+/* =========================================================
+   TÜM İÇERİK BURADAN DEĞİŞİR. Sadece bu bölümü düzenlemen yeter.
+   ========================================================= */
+const SITE = {
+  league: "Valorant Premier",
+  region: "Türkiye",
+  stats: [            // [sayı, etiket]
+    ["—", "Sıralama"],
+    ["0", "Galibiyet"],
+    ["0", "Mağlubiyet"],
+    ["5", "Oyuncu"]
+  ],
+  players: [          // foto: "players/nick.jpg" gibi yaz, boşsa baş harf çıkar
+    { nick: "Oyuncu1", role: "Duelist",    agent: "Jett",   captain: true,  tracker: "", foto: "" },
+    { nick: "Oyuncu2", role: "Initiator",  agent: "Sova",   tracker: "", foto: "" },
+    { nick: "Oyuncu3", role: "Controller", agent: "Omen",   tracker: "", foto: "" },
+    { nick: "Oyuncu4", role: "Sentinel",   agent: "Killjoy",tracker: "", foto: "" },
+    { nick: "Oyuncu5", role: "Flex",       agent: "Fade",   tracker: "", foto: "" }
+  ],
+  matches: [          // result: "W" kazandık, "L" kaybettik, "" henüz oynanmadı
+    { date: "2026-12-28T20:00", opp: "Rakip Takım", stage: "Premier Maçı", map: "", score: "", result: "" }
+    // { date: "2026-12-14T20:00", opp: "Örnek Takım", stage: "Premier Maçı", map: "Ascent", score: "13-9", result: "W" },
+  ],
+  news: [
+    { date: "2026-12-21", title: "Manifesto Esports Valorant Premier'de!", text: "Takımımız Valorant Premier'e katıldı. Maç programı ve sonuçları bu sayfadan takip edebilirsiniz." }
+  ],
+  socials: [          // url boş bırakılanlar gizlenir
+    { name: "Discord",   url: "" },
+    { name: "Instagram", url: "" },
+    { name: "Twitter / X", url: "" },
+    { name: "Twitch",    url: "" },
+    { name: "YouTube",   url: "" }
+  ]
+};
+/* ========================================================= */
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = d => new Date(d).toLocaleString('tr-TR',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+
+$('b-league').textContent = SITE.league;
+$('b-region').textContent = SITE.region;
+$('yr').textContent = new Date().getFullYear();
+
+$('stats').innerHTML = SITE.stats.map(([n,l]) =>
+  `<div class="stat"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join('');
+
+$('roster').innerHTML = SITE.players.map(p => `
+  <div class="player">
+    ${p.captain ? '<span class="captain">KAPTAN</span>' : ''}
+    <div class="avatar">${p.foto ? `<img src="${esc(p.foto)}" alt="${esc(p.nick)}">` : esc(p.nick[0] || '?')}</div>
+    <h3>${esc(p.nick)}</h3>
+    <div class="role">${esc(p.role)}</div>
+    <div class="meta">Ana ajan: ${esc(p.agent)}</div>
+    ${p.tracker ? `<a class="tr" href="${esc(p.tracker)}" target="_blank" rel="noopener">Tracker profili →</a>` : ''}
+  </div>`).join('');
+
+const row = m => `
+  <div class="match">
+    <div class="d">${esc(fmt(m.date))}</div>
+    <div class="vs">MFSTO vs ${esc(m.opp)}<small>${esc(m.stage)}${m.map ? ' · ' + esc(m.map) : ''}</small></div>
+    <div class="res ${m.result || 'U'}">${m.result ? esc(m.score || m.result) : 'YAKINDA'}</div>
+  </div>`;
+const up = SITE.matches.filter(m => !m.result).sort((a,b) => new Date(a.date)-new Date(b.date));
+const done = SITE.matches.filter(m => m.result).sort((a,b) => new Date(b.date)-new Date(a.date));
+$('upcoming').innerHTML = up.length ? up.map(row).join('') : '<div class="empty">Yaklaşan maç yok.</div>';
+$('results').innerHTML = done.length ? done.map(row).join('') : '<div class="empty">Henüz oynanmış maç yok.</div>';
+
+$('news').innerHTML = SITE.news.map(n => `
+  <article class="post"><time>${esc(new Date(n.date).toLocaleDateString('tr-TR'))}</time><h3>${esc(n.title)}</h3><p>${esc(n.text)}</p></article>`).join('');
+
+$('socials').innerHTML = SITE.socials.filter(s => s.url).map(s =>
+  `<a class="btn dark" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')
+  || '<div class="empty">Sosyal medya bağlantıları yakında.</div>';
+</script>
+</body>
+</html>
