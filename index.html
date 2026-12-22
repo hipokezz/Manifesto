@@ -177,6 +177,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);text-al
   <section id="kadro">
     <div class="sec-title"><h2>Kadro</h2></div>
     <div class="roster" id="roster"></div>
+<div class="sec-title" style="margin-top:34px"><h2>Yedekler</h2></div>
+<div class="roster" id="reserves"></div>
   </section>
 
   <section id="maclar">
@@ -213,7 +215,7 @@ const SITE = {
     ["—", "Sıralama"],
     ["0", "Galibiyet"],
     ["0", "Mağlubiyet"],
-    ["5", "Oyuncu"]
+    ["6", "Oyuncu"]
   ],
   players: [          // foto: "players/nick.jpg" gibi yaz, boşsa baş harf çıkar
     { nick: "lennister",       role: "Kaptan",    agent: "Miks",         captain: true, tracker: "", foto: "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/fullportrait.png" },
@@ -222,6 +224,7 @@ const SITE = {
     { nick: "Böyle iyi",      role: "Duelist",   agent: "Waylay",        tracker: "", foto: "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/fullportrait.png" },
     { nick: "CEO of JCJC",    role: "Sentinel",  agent: "Killjoy",      tracker: "", foto: "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/fullportrait.png" }
   ],
+  reserves: [{ nick: "Elijah", role: "Yedek", agent: "Sova", tracker: "", foto: "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/fullportrait.png" }],
   matches: [          // Yaklaşan maçlar kesinleşince buraya eklenir.
   ],
   news: [
@@ -256,6 +259,14 @@ $('roster').innerHTML = SITE.players.map(p => `
     <div class="role">${esc(p.role)}</div>
     <div class="meta">Ana ajan: ${esc(p.agent)}</div>
     ${p.tracker ? `<a class="tr" href="${esc(p.tracker)}" target="_blank" rel="noopener">Tracker profili →</a>` : ''}
+  </div>`).join('');
+
+$('reserves').innerHTML = (SITE.reserves || []).map(p => `
+  <div class="player">
+    <div class="avatar">${p.foto ? `<img src="${esc(p.foto)}" alt="${esc(p.nick)}">` : esc(p.nick[0] || '?')}</div>
+    <h3>${esc(p.nick)}</h3>
+    <div class="role">${esc(p.role)}</div>
+    <div class="meta">Ana ajan: ${esc(p.agent)}</div>
   </div>`).join('');
 
 const row = m => `
